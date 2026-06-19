@@ -73,8 +73,6 @@ Aplikasi dapat merespons dengan cepat dan stabil.
 | Fungsionalitas | ⬜ | |
 | Antarmuka Pengguna | ⬜ | |
 | Kinerja | ⬜ | |
-| Keamanan | ⬜ | |
-| Error Handling | ⬜ | |
 
 ## Kesimpulan
 
